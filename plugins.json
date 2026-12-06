@@ -51,6 +51,29 @@
         "name": "Circle FTP"
     },
     {
+        "iconUrl": "https://ctghall.com/favicon.png",
+        "fileHash": "sha256-54f53b7144ad4141c008fd9e6eb408155689f0a91c0ed6d6ffe85bfebf41f819",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
+        "fileSize": 121382,
+        "status": 1,
+        "language": "bn",
+        "authors": [
+            "Wizdier"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie"
+        ],
+        "version": 1,
+        "internalName": "CTG Hall",
+        "description": "CTG Hall — Movies, TV Series and Anime from the CTG Hall BDIX media server",
+        "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/CTG Hall.cs3",
+        "name": "CTG Hall"
+    },
+    {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/ctgmovies.png",
         "fileHash": "sha256-04d370007f8373534eb208cf009edf5cb51b9c498e7d02505563498239e30994",
         "apiVersion": 1,
@@ -189,6 +212,27 @@
         "name": "ICC FTP"
     },
     {
+        "iconUrl": "http://khulnaplex.net/assets/images/icon-192.png",
+        "fileHash": "sha256-0165ddca2b88b3e4ff075ce94771c3c4bfb767a073cab1b9642488723add51c1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
+        "fileSize": 118592,
+        "status": 1,
+        "language": "bn",
+        "authors": [
+            "Wizdier"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "KhulnaPlex",
+        "description": "KhulnaPlex — Movies and TV Series from the KhulnaPlex BDIX portal",
+        "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/KhulnaPlex.cs3",
+        "name": "KhulnaPlex"
+    },
+    {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/mediaserver.png",
         "fileHash": "sha256-8d40bf8a6627cf443909ca007d0aab98a72fa508a2a4dc03c7ecb5038926280b",
         "apiVersion": 1,
@@ -256,10 +300,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Wizstream-Icon.png",
-        "fileHash": "sha256-618076f53c8ad8226b0bd44e136307a630d73ab28b55bc59196c0ec2642891a7",
+        "fileHash": "sha256-1fa297735bf13887aa94a572878a8b828d46c2a3e218c453ed1dcc31d080f3e2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 1671978,
+        "fileSize": 1680154,
         "status": 1,
         "authors": [
             "Wizdier"
@@ -272,7 +316,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 360,
+        "version": 361,
         "internalName": "Wizstream",
         "description": "A multi source extensions with TMDB and Anilist Catalogue",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Wizstream.cs3",
