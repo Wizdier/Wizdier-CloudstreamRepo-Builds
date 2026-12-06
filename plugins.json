@@ -52,10 +52,10 @@
     },
     {
         "iconUrl": "https://ctghall.com/favicon.png",
-        "fileHash": "sha256-54f53b7144ad4141c008fd9e6eb408155689f0a91c0ed6d6ffe85bfebf41f819",
+        "fileHash": "sha256-2d052fec3ff9345406cadd193afc0f9a254db275876ccc615da791111f065fa3",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 121382,
+        "fileSize": 121386,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -67,7 +67,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "CTG Hall",
         "description": "CTG Hall — Movies, TV Series and Anime from the CTG Hall BDIX media server",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/CTG Hall.cs3",
@@ -300,10 +300,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Wizstream-Icon.png",
-        "fileHash": "sha256-1fa297735bf13887aa94a572878a8b828d46c2a3e218c453ed1dcc31d080f3e2",
+        "fileHash": "sha256-109a3ccba73e03ea92375cad7f9d59d3ed788efc8b41b05ebf5e11ca2265615a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 1680154,
+        "fileSize": 1680167,
         "status": 1,
         "authors": [
             "Wizdier"
@@ -316,7 +316,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 361,
+        "version": 362,
         "internalName": "Wizstream",
         "description": "A multi source extensions with TMDB and Anilist Catalogue",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Wizstream.cs3",
