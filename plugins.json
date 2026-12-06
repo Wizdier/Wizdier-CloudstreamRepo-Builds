@@ -52,10 +52,10 @@
     },
     {
         "iconUrl": "https://ctghall.com/favicon.png",
-        "fileHash": "sha256-2d052fec3ff9345406cadd193afc0f9a254db275876ccc615da791111f065fa3",
+        "fileHash": "sha256-b54d244fa1227ed495726314b4f77d97408238e7e2e3c6432a765a06c0b71f30",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 121386,
+        "fileSize": 121417,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -67,7 +67,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "CTG Hall",
         "description": "CTG Hall — Movies, TV Series and Anime from the CTG Hall BDIX media server",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/CTG Hall.cs3",
@@ -213,10 +213,10 @@
     },
     {
         "iconUrl": "http://khulnaplex.net/assets/images/icon-192.png",
-        "fileHash": "sha256-0165ddca2b88b3e4ff075ce94771c3c4bfb767a073cab1b9642488723add51c1",
+        "fileHash": "sha256-e623bb8338dfe65873ed24fbc4364cd64900cdcf27f541620796baca018e1eb2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 118592,
+        "fileSize": 118554,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -226,7 +226,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "KhulnaPlex",
         "description": "KhulnaPlex — Movies and TV Series from the KhulnaPlex BDIX portal",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/KhulnaPlex.cs3",
