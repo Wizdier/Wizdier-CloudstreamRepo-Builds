@@ -26,11 +26,11 @@
 ---
 
 ## What you get
-| Category | Available services (the source atlas) |
+| Category | Available services |
 | :--- | :--- |
-| **BDIX** | **Cineplex BD**, **FTPBD**, **Circle FTP**, **CTG Movies**, **MediaVault**, **FlixHub**, **DhakaFlix**, **DhakaFlix Anime** |
-| **Web Servers** | **Bingr**, **PirateXPlay**, **PirateXPlay Max**, **Movy**, **MultiMovies**, **Cinejoy**, **CNO**, **Kartoons**, **ToonStream**, **7Movies**, **1Shows** |
-| **Anime Servers** | **AnimeX**, **AniZone**, **AniHQ**, **Sky**, **Ani.pm**, **Kartoons Anime**, **ToonStream Anime**, **7Movies Anime**, **1Shows Anime** |
+| **BDIX** | **Cineplex BD**, **FTPBD**, **Circle FTP**, **CTG Movies**, **MediaVault**, **FlixHub**, **DhakaFlix**, **ICC FTP**, **RoarZone**, **CTGHall**, **KhulnaPlex** |
+| **Web Servers** | **Bingr**, **PirateXPlay**, **Movy**, **MultiMovies**, **Cinejoy**, **CNO**, **Kartoons**, **ToonStream**, **EE3** |
+| **Anime Servers** | **AnimeX**, **AniZone**, **AniHQ**, **Ani.pm**, **ReAnime** |
 | **Subtitles** | **Wyzie Subs** integration adds subtitles |
 | **Ratings** | **MDBList** integration shows **IMDb**, **Rotten Tomatoes**, **Metacritic**, and **MAL** scores together on the page. |
 | **Skip Times** | **IntroDB** / **TheIntroDB** integration fetches community skip stamps for intros, recaps and outros on supported shows and movies. |
