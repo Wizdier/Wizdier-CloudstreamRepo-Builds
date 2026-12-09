@@ -52,10 +52,10 @@
     },
     {
         "iconUrl": "https://ctghall.com/favicon.png",
-        "fileHash": "sha256-b54d244fa1227ed495726314b4f77d97408238e7e2e3c6432a765a06c0b71f30",
+        "fileHash": "sha256-267b1afeb722999410a9ac50134c8c78e73d8927164b7f7d4bfa2508e651ed6a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 121417,
+        "fileSize": 124662,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -67,7 +67,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "CTG Hall",
         "description": "CTG Hall — Movies, TV Series and Anime from the CTG Hall BDIX media server",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/CTG Hall.cs3",
@@ -98,10 +98,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/dhakaflix.png",
-        "fileHash": "sha256-4376249148a9a6ddfd27b6ed27aa92ee487b1220f61400813a0b5f3dd30a6f7c",
+        "fileHash": "sha256-0272cd94e42552e7eb8880496404f43ab4b03027045e86e76aada5088792c6c5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 158984,
+        "fileSize": 162021,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -114,7 +114,7 @@
             "AnimeMovie",
             "Cartoon"
         ],
-        "version": 13,
+        "version": 14,
         "internalName": "DhakaFlix",
         "description": "DhakaFlix — Movies, TV Series and Anime from the DhakaFlix LAN network",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/DhakaFlix.cs3",
@@ -280,7 +280,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/wiz-activator.png",
-        "fileHash": "sha256-770cac6b51f0d0d2c2e040c3953d66e906d8e68db64014c741028a1c8f7e374e",
+        "fileHash": "sha256-c89f5e09ae84ee1e292942863cc855f184f987ff86cf3476503d8d9d52be1299",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
         "fileSize": 88393,
@@ -292,7 +292,7 @@
         "tvTypes": [
             "Others"
         ],
-        "version": 15,
+        "version": 16,
         "internalName": "Wiz Activator",
         "description": "Wiz Activator - enter your Wizdier key once here and every Wizdier extension on this device unlocks",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Wiz Activator.cs3",
