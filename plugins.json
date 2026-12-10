@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "http://cineplexbd.net/favicon.png?v=2",
-        "fileHash": "sha256-5ea73b937f18a9261e5eecc66b120e4c3d37927220b7bf94e66590e1627901d6",
+        "fileHash": "sha256-eda80e610cf805ffb04f291e13273f4150279e054ec35036b7ea36ea7970db91",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 179319,
+        "fileSize": 179655,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -17,7 +17,7 @@
             "AnimeMovie",
             "Cartoon"
         ],
-        "version": 50,
+        "version": 51,
         "internalName": "Cineplex BD",
         "description": "Stream Movies, Anime, TV Series from Cineplexbd.",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Cineplex BD.cs3",
@@ -75,10 +75,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/ctgmovies.png",
-        "fileHash": "sha256-04d370007f8373534eb208cf009edf5cb51b9c498e7d02505563498239e30994",
+        "fileHash": "sha256-b512992b9ee3df3a0f5de77079f0d3017c16c276bbd0139d9510cc42efb93532",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 175227,
+        "fileSize": 175935,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -90,7 +90,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 46,
+        "version": 47,
         "internalName": "CTGMovies",
         "description": "CTGMovies — Movies, TV Shows and Anime",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/CTGMovies.cs3",
@@ -98,10 +98,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/dhakaflix.png",
-        "fileHash": "sha256-0272cd94e42552e7eb8880496404f43ab4b03027045e86e76aada5088792c6c5",
+        "fileHash": "sha256-873ec53a2be1f7a2e81300b923030f87f02da7df01efccece9f7d61d8e518e22",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 162021,
+        "fileSize": 161458,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -114,7 +114,7 @@
             "AnimeMovie",
             "Cartoon"
         ],
-        "version": 14,
+        "version": 15,
         "internalName": "DhakaFlix",
         "description": "DhakaFlix — Movies, TV Series and Anime from the DhakaFlix LAN network",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/DhakaFlix.cs3",
@@ -168,10 +168,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/FTPBD.png",
-        "fileHash": "sha256-01c3b8916542270ac8ffac2a5b5156d02ddd036893d5c3345ea86b03ef83c745",
+        "fileHash": "sha256-ce9035b8333ed438d0599260c03006f19a2f35a3e2b8ac473311a4dc49a8b5e2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 227434,
+        "fileSize": 228140,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -182,7 +182,7 @@
             "TvSeries",
             "AnimeMovie"
         ],
-        "version": 48,
+        "version": 49,
         "internalName": "FTPBD",
         "description": "FTPBD — Movies, TV Series and Anime from FTPBD",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/FTPBD.cs3",
@@ -190,10 +190,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/iccftp.png",
-        "fileHash": "sha256-5a18c2e5d3769dc2fa2169770d30716ebdc7466fb1eac67bb4788f4310749a4c",
+        "fileHash": "sha256-cacca787a971f06e379bac5fdc8bf9cad9c3ce8325d3b3a3b4a0abbee0951484",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 127150,
+        "fileSize": 126726,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -205,7 +205,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "ICC FTP",
         "description": "ICC FTP — Movies, TV Shows and Anime from the ICC CDN fleet (BDIX LAN)",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/ICC FTP.cs3",
@@ -257,10 +257,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=cdn.roarzone.net&sz=%size%",
-        "fileHash": "sha256-58eda943cce5a0b972932eb420ca28d99ac50b6ceb9fed54c25fdd40d2ee13e3",
+        "fileHash": "sha256-638e9a2e005bc90d8cb952b0801858dd64cc4dbeb055fef1ec4f0256604476ce",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 128837,
+        "fileSize": 128542,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -272,7 +272,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "RoarZone",
         "description": "RoarZone — Movies, TV Series and Anime from the RoarZone BDIX media server",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/RoarZone.cs3",
@@ -300,10 +300,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Wizstream-Icon.png",
-        "fileHash": "sha256-faf3d06c3af8c5a937f14baaabfc41cac2715ba25e05c404edf43734efad6447",
+        "fileHash": "sha256-16cabc3a8a8a917cc61d93e928c7ad8e2e6118f009512b89bbcdd1235aba0446",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 1680219,
+        "fileSize": 1681484,
         "status": 1,
         "authors": [
             "Wizdier"
@@ -316,7 +316,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 364,
+        "version": 365,
         "internalName": "Wizstream",
         "description": "A multi source extensions with TMDB and Anilist Catalogue",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Wizstream.cs3",
