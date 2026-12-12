@@ -190,10 +190,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/iccftp.png",
-        "fileHash": "sha256-53e27515ac31385de599d88b17948bd259f23d65cfe841f698a0830bb1f27cfb",
+        "fileHash": "sha256-95d8b07b680ea9c6a6b9497f466488ab5c5a60a996b9d60bcac5dc7222d23f9d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 132138,
+        "fileSize": 132149,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -205,7 +205,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "ICC FTP",
         "description": "ICC FTP — Movies, TV Shows and Anime from the ICC CDN fleet (BDIX LAN)",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/ICC FTP.cs3",
@@ -300,10 +300,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Wizstream-Icon.png",
-        "fileHash": "sha256-9d6c9b9c68592418ff9858e6f88fefba49f34246ae0d983416a5a47c1b0cef70",
+        "fileHash": "sha256-7b347270827d0cb82359cdce186c12bba7ca28bfc9f0efefc409f9ebc0e7a6ac",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 1733996,
+        "fileSize": 1734149,
         "status": 1,
         "authors": [
             "Wizdier"
@@ -316,7 +316,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 370,
+        "version": 371,
         "internalName": "Wizstream",
         "description": "A multi source extensions with TMDB and Anilist Catalogue",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Wizstream.cs3",
