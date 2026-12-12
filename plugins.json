@@ -321,10 +321,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Wizstream-Icon.png",
-        "fileHash": "sha256-da48f861acc9680bd1cac1de3b3b28df13228ecfe2c164f88f599cb51eab7d08",
+        "fileHash": "sha256-8c1e9a00f65f5bcec1c9f90e610169cab8e2fbdb071f8aa7736631a4c9051121",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 1733400,
+        "fileSize": 1733465,
         "status": 1,
         "authors": [
             "Wizdier"
@@ -337,7 +337,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 376,
+        "version": 377,
         "internalName": "Wizstream",
         "description": "A multi source extensions with TMDB and Anilist Catalogue",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Wizstream.cs3",
