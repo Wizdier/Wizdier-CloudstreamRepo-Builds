@@ -300,10 +300,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Wizstream-Icon.png",
-        "fileHash": "sha256-d5bf88fea53345ab8101ddb4e9f0204ae9f5d5e14b6bcf10e3911662093fc465",
+        "fileHash": "sha256-2c64aaf7747b29fdffb373eee169642e76538949f7c7ec50e49de351e0bf7229",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 1732066,
+        "fileSize": 1732993,
         "status": 1,
         "authors": [
             "Wizdier"
