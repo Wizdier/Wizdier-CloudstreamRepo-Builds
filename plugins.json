@@ -190,10 +190,10 @@
     },
     {
         "iconUrl": "http://103.96.104.6/images/logo-d.jpg",
-        "fileHash": "sha256-46fa3e4dfbec0d06fbf24958131b3f8af3579becb3a364f81d09881f8b8de868",
+        "fileHash": "sha256-40a2013a4f456260f3697d32384cd606cfb8e6435d816fde0151fd21696de92a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 122014,
+        "fileSize": 121920,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -203,7 +203,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "Ghuri",
         "description": "Ghuri — Movies and TV Series from the Ghuri BDIX streaming portal",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Ghuri.cs3",
@@ -321,10 +321,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Wizstream-Icon.png",
-        "fileHash": "sha256-c399528d205e357e07f67a9f17d8c7518779316bc7122745aed051e8dfdf2d52",
+        "fileHash": "sha256-da48f861acc9680bd1cac1de3b3b28df13228ecfe2c164f88f599cb51eab7d08",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 1733037,
+        "fileSize": 1733400,
         "status": 1,
         "authors": [
             "Wizdier"
@@ -337,7 +337,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 375,
+        "version": 376,
         "internalName": "Wizstream",
         "description": "A multi source extensions with TMDB and Anilist Catalogue",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Wizstream.cs3",
