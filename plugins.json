@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "http://cineplexbd.net/favicon.png?v=2",
-        "fileHash": "sha256-eda80e610cf805ffb04f291e13273f4150279e054ec35036b7ea36ea7970db91",
+        "fileHash": "sha256-3d04c28570d04dd1f31e4d1303f3cb7540c8d97991def5da1f7dbcf420eda96a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 179655,
+        "fileSize": 179605,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -17,7 +17,7 @@
             "AnimeMovie",
             "Cartoon"
         ],
-        "version": 51,
+        "version": 52,
         "internalName": "Cineplex BD",
         "description": "Stream Movies, Anime, TV Series from Cineplexbd.",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Cineplex BD.cs3",
@@ -190,10 +190,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/iccftp.png",
-        "fileHash": "sha256-95d8b07b680ea9c6a6b9497f466488ab5c5a60a996b9d60bcac5dc7222d23f9d",
+        "fileHash": "sha256-465cdea2efd992ab801e19bb863b625989353e5531414e4123fa515d6dc1e412",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 132149,
+        "fileSize": 138355,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -205,9 +205,9 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 4,
+        "version": 5,
         "internalName": "ICC FTP",
-        "description": "ICC FTP — Movies, TV Shows and Anime from the ICC CDN fleet (BDIX LAN)",
+        "description": "ICC FTP — Movies, TV Shows and Anime from the ICC CDN catalog (BDIX LAN)",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/ICC FTP.cs3",
         "name": "ICC FTP"
     },
@@ -300,10 +300,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Wizstream-Icon.png",
-        "fileHash": "sha256-37a246ddd654ebcf561a24204fcdc25487852c3166d32b52a0702199c127aa84",
+        "fileHash": "sha256-f8477e5555d098e5c10c353cfcdac26ba8ef14763fdff5f7ddea7ea56117fea8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 1735817,
+        "fileSize": 1736931,
         "status": 1,
         "authors": [
             "Wizdier"
@@ -316,7 +316,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 372,
+        "version": 373,
         "internalName": "Wizstream",
         "description": "A multi source extensions with TMDB and Anilist Catalogue",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Wizstream.cs3",
