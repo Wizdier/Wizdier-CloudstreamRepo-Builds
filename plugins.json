@@ -189,6 +189,27 @@
         "name": "FTPBD"
     },
     {
+        "iconUrl": "http://103.96.104.6/images/logo-d.jpg",
+        "fileHash": "sha256-46fa3e4dfbec0d06fbf24958131b3f8af3579becb3a364f81d09881f8b8de868",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
+        "fileSize": 122014,
+        "status": 1,
+        "language": "bn",
+        "authors": [
+            "Wizdier"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Ghuri",
+        "description": "Ghuri — Movies and TV Series from the Ghuri BDIX streaming portal",
+        "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Ghuri.cs3",
+        "name": "Ghuri"
+    },
+    {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/iccftp.png",
         "fileHash": "sha256-465cdea2efd992ab801e19bb863b625989353e5531414e4123fa515d6dc1e412",
         "apiVersion": 1,
