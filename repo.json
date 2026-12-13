@@ -1,0 +1,9 @@
+{
+    "name": "Wizdier NSFW Repository",
+    "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/nsfw/icons/WizstreamNSFW-Icon.png",
+    "description": "Cloudstream NSFW extension repository by Wizdier — one locked all-in-one bundle.",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/nsfw/plugins.json"
+    ]
+}
