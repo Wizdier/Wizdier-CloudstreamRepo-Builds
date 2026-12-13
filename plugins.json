@@ -190,10 +190,10 @@
     },
     {
         "iconUrl": "http://103.96.104.6/images/logo-d.jpg",
-        "fileHash": "sha256-40a2013a4f456260f3697d32384cd606cfb8e6435d816fde0151fd21696de92a",
+        "fileHash": "sha256-349e47ebe7f0c6420ad4faec51e0b3075fe7457b788e787479cb24e161beff08",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 121920,
+        "fileSize": 121961,
         "status": 1,
         "language": "bn",
         "authors": [
@@ -203,7 +203,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "Ghuri",
         "description": "Ghuri — Movies and TV Series from the Ghuri BDIX streaming portal",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Ghuri.cs3",
