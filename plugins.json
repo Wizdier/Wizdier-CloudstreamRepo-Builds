@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/nsfw/icons/WizstreamNSFW-Icon.png",
-        "fileHash": "sha256-d2093de1f5683e51744306f14a6851d7f278b1e3ac10d20d417d71b0ed6966bd",
+        "fileHash": "sha256-c2c0aca20648f7a918b88456ff0ec0b794abab8770b99f4a16bedcaa14ab2992",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo-Builds",
-        "fileSize": 812523,
+        "fileSize": 809775,
         "status": 1,
         "language": "en",
         "authors": [
