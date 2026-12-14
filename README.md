@@ -28,9 +28,9 @@
 ## What you get
 | Category | Available services |
 | :--- | :--- |
-| **BDIX** | **Cineplex BD**, **FTPBD**, **Circle FTP**, **CTG Movies**, **MediaVault**, **FlixHub**, **DhakaFlix**, **ICC FTP**, **RoarZone**, **CTGHall**, **KhulnaPlex** |
+| **BDIX** | **Cineplex BD**, **FTPBD**, **Circle FTP**, **CTG Movies**, **MediaVault**, **FlixHub**, **DhakaFlix**, **ICC FTP**, **RoarZone**, **CTGHall**, **KhulnaPlex**, **Ghuri** |
 | **Web Servers** | **Bingr**, **PirateXPlay**, **Movy**, **MultiMovies**, **Cinejoy**, **CNO**, **Kartoons**, **ToonStream**, **EE3** |
-| **Anime Servers** | **AnimeX**, **AniZone**, **AniHQ**, **Ani.pm**, **ReAnime** |
+| **Anime Servers** | **AnimeX**, **AniZone**, **AniHQ**, **Ani.pm**, **ReAnime**, **UniqueStream** |
 | **Subtitles** | **Wyzie Subs** integration adds subtitles |
 | **Ratings** | **MDBList** integration shows **IMDb**, **Rotten Tomatoes**, **Metacritic**, and **MAL** scores together on the page. |
 | **Skip Times** | **IntroDB** / **TheIntroDB** integration fetches community skip stamps for intros, recaps and outros on supported shows and movies. |
