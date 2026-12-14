@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/nsfw/icons/WizstreamNSFW-Icon.png",
-        "fileHash": "sha256-08baef89c07e483dad6303317b3836ab7322c1de466006d06c65e5d7bd8de100",
+        "fileHash": "sha256-14002c16430af3f51d31a7453b9820339f3ea1b65471c8f91767723d92a1423e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo-Builds",
-        "fileSize": 808535,
+        "fileSize": 812641,
         "status": 1,
         "language": "en",
         "authors": [
@@ -13,9 +13,9 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "Wizstream NSFW",
-        "description": "All Wizdier NSFW sources in one locked install — one extension, one settings screen. Requires your Wizdier key: install Wiz Activator and enter the key once, and every Wizdier extension on the device unlocks.",
+        "description": "All Wizdier NSFW sources in one locked install — one extension, one settings screen. The bundled sources stay hidden until your Wizdier key activates the device: install Wiz Activator (or use this extension's settings) and enter the key once — every Wizdier extension unlocks and all sources appear.",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/nsfw/Wizstream NSFW.cs3",
         "name": "Wizstream NSFW"
     }
