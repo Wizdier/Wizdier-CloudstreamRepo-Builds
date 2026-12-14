@@ -3,14 +3,17 @@
 > One locked CloudStream extension — multiple NSFW sites inside.
 
 **Wizstream NSFW** bundles multiple NSFW sites into a single CloudStream
-extension: install it once and every included site appears in the app's
-source picker as its own catalogue. No per-site installs, no separate
-updates — every bundle update refreshes all sources at once.
+extension: install it once, activate it, and every included site appears in
+the app's source picker as its own catalogue. No per-site installs, no
+separate updates — every bundle update refreshes all sources at once.
 
-The extension is **locked** and bound to the Wiz Activator: it requires
-activation with a Wizdier key. Install **Wiz Activator** from the main
-Wizdier repository, enter your key once, and every Wizdier extension on
-the device unlocks.
+The extension is **locked** and **hidden** until activation: without a
+Wizdier key nothing loads and the bundle never lists what it consists of —
+you only see the one "Wizstream NSFW" entry. Activate with a Wizdier key
+(install **Wiz Activator** from the main Wizdier repository, or open
+Wizstream NSFW's settings gear and enter the key there) and every Wizdier
+extension on the device unlocks — all bundled sources appear at once, no
+restart needed.
 
 ## Installation
 
@@ -23,16 +26,18 @@ the device unlocks.
    ```
 
 3. Install **Wizstream NSFW** from the repository.
-4. Install **Wiz Activator** from the main
-   [Wizdier repository](https://github.com/Wizdier/Wizdier-CloudstreamRepo-Builds)
-   and enter your Wizdier key (get one from the Discord server below).
+4. Enter your Wizdier key (get one from the Discord server below) — either
+   in **Wiz Activator** from the main
+   [Wizdier repository](https://github.com/Wizdier/Wizdier-CloudstreamRepo-Builds),
+   or directly in Wizstream NSFW's settings gear.
 
 ## What you get
 
 One extension that consists of multiple NSFW sites — galleries, tubes and
 archives, each with its own catalogue, search and (where relevant) its own
 settings row under the extension's settings gear. The whole bundle sits
-behind the Wizdier activation seal: no key, no content.
+behind the Wizdier activation seal: no key, no content — and no names
+either, until the key lands.
 
 ---
 
