@@ -277,13 +277,13 @@
         "name": "Mediaserver"
     },
     {
-        "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Icon.png",
-        "fileHash": "sha256-37f33f8ff1d3724eb5bbda20ce6e91c26b9da5ea1504f4f87a3a213c20aad0bc",
+        "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Movielinkbd-Icon.png",
+        "fileHash": "sha256-735457500ff49d081069996ced99b7737eb00034e741ff3dba68507cfa707873",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 50137,
+        "fileSize": 54631,
         "status": 1,
-        "language": "en",
+        "language": "bn",
         "authors": [
             "Wizdier"
         ],
@@ -291,9 +291,9 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "Movielinkbd",
-        "description": "MovieLinkBD — Movies & Web Series from movielinkbd.tv (Bangla, Hindi, Dual Audio)",
+        "description": "MovieLinkBD — Bangla, Hindi & Dual Audio Movies and Web Series (movielinkbd.org)",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Movielinkbd.cs3",
         "name": "Movielinkbd"
     },
