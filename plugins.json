@@ -277,6 +277,27 @@
         "name": "Mediaserver"
     },
     {
+        "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Icon.png",
+        "fileHash": "sha256-37f33f8ff1d3724eb5bbda20ce6e91c26b9da5ea1504f4f87a3a213c20aad0bc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
+        "fileSize": 50137,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Wizdier"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Movielinkbd",
+        "description": "MovieLinkBD — Movies & Web Series from movielinkbd.tv (Bangla, Hindi, Dual Audio)",
+        "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Movielinkbd.cs3",
+        "name": "Movielinkbd"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=cdn.roarzone.net&sz=%size%",
         "fileHash": "sha256-638e9a2e005bc90d8cb952b0801858dd64cc4dbeb055fef1ec4f0256604476ce",
         "apiVersion": 1,
@@ -321,10 +342,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/icons/Wizstream-Icon.png",
-        "fileHash": "sha256-1e804cb3cfa176419c48ceed3eddf96d660e36e522ec6781fc9a782874448434",
+        "fileHash": "sha256-0b17f5c3f6310e342299f8a8b2cb5e9a229e68b3cc869725d3a3252a42b475bf",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Wizdier/Wizdier-CloudstreamRepo",
-        "fileSize": 1735626,
+        "fileSize": 1742229,
         "status": 1,
         "authors": [
             "Wizdier"
@@ -337,7 +358,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 382,
+        "version": 384,
         "internalName": "Wizstream",
         "description": "A multi source extensions with TMDB and Anilist Catalogue",
         "url": "https://raw.githubusercontent.com/Wizdier/Wizdier-CloudstreamRepo-Builds/main/Wizstream.cs3",
